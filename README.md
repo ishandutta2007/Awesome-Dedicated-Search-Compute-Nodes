@@ -1,46 +1,41 @@
-# Awesome-Dedicated-Search-Compute-Nodes
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Dedicated Search Compute Nodes — Full-Text, Vector & Hybrid Search Infrastructure" width="100%" />
+</p>
 
-## Top Dedicated Search Compute Nodes Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Dedicated-Search-Compute-Nodes/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Dedicated-Search-Compute-Nodes?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🔍 Awesome Dedicated Search Compute Nodes
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Dedicated Full-Text Search Nodes, Hybrid Lexical + Vector Retrieval, Workload Isolation, Inverted Indexes & High-Throughput Search Engines*  
+> **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects for Dedicated Full-Text Search Nodes, Hybrid Lexical + Vector Retrieval, Workload Isolation, Inverted Indexes & High-Throughput Search Engines.**
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Dedicated Search Compute Nodes**. These systems offload resource-intensive full-text indexing, BM25 lexical scoring, fuzzy matching, geospatial queries, and HNSW vector similarity search onto isolated compute nodes—preventing CPU, RAM, and disk I/O contention on primary transactional (OLTP) databases while delivering sub-50ms search latency at scale.
 
+**Ideal for:** Search Architects, Backend Engineers, AI/RAG Developers, and Database Administrators (DBAs) evaluating managed search clouds or self-hosted distributed search clusters.
 
+## 📑 Table of Contents
 
-**Examples** include MongoDB Atlas Search Node, Elastic Cloud, Algolia, Typesense Cloud, Meilisearch Cloud, OpenSearch Service, Vespa Cloud, Pinecone, Qdrant, and Weaviate (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, distributed search clusters, instant typo-tolerant search engines, hybrid vector-lexical databases, and embedded search libraries — ideal for search architects, backend engineers, AI/RAG developers, and DBAs.
+The global enterprise search and vector database market is estimated at **$6.5B–$8.5B+ in 2026** (projected to exceed $15B by 2030), driven by AI-powered RAG pipelines, hybrid lexical + semantic search, and real-time analytics. The sector is **moderately fragmented** rather than winner-take-all: hyperscalers (AWS, MongoDB) and established incumbents (Elastic, Algolia) anchor broad enterprise workloads, while specialized vector-native and developer-first engines (Pinecone, Qdrant, Weaviate, Meilisearch, Typesense) capture fast-growing AI and instant-search niches.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +50,61 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Meilisearch Cloud](https://meilisearch.com)** | Fully managed cloud platform for Meilisearch providing dedicated search instances, automated updates, analytics, and hybrid semantic/keyword search APIs. | Starts at ~$14.88–$20/mo (XS instance tier + base resource/disk costs). | 14-day free trial (no credit card required); no permanent free cloud tier. | ~$60M est. valuation ($22M total funding) |
 | **[Typesense Cloud](https://typesense.org)** | Managed cloud service for Typesense offering dedicated, globally distributed RAM-optimized search clusters with zero-ops scaling and sub-50ms instant search. | Starts at ~$0.03–$0.045/hr (~$21.60–$32/mo) for 0.5 GB RAM / 2 Burst vCPUs. | One-time free allowance: 720 node-hours (~30 days) on 0.5 GB RAM / 2 vCPU cluster + 10 GB outbound bandwidth. | Bootstrapped ($0 VC funding), >$10M ARR |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
+- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+  Distributed, RESTful search and analytics engine built on Apache Lucene supporting dedicated master, data, ingest, and ML compute nodes.
 
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+  Lightning-fast, open-source search engine written in Rust featuring out-of-the-box typo tolerance, prefix search, faceted filtering, and hybrid vector search.
 
-- **[OpenSearch](https://github.com)**  
-
-  Community-driven, Apache 2.0-licensed distributed search and analytics engine forked from Elasticsearch supporting dedicated master, data, ingest, and ML compute nodes.
-
-
-
-- **[Vespa](https://github.com)**  
-
-  High-performance open-source engine for low-latency computation over large datasets, combining lexical BM25 search, approximate nearest-neighbor vector search, and real-time ML ranking.
-
-
-
-- **[Meilisearch](https://github.com)**  
-
-  Lightning-fast, open-source search engine written in Rust featuring out-of-the-box typo tolerance, prefix search, faceted filtering, and hybrid vector search as a self-hosted Algolia alternative.
-
-
-
-- **[Typesense](https://github.com)**  
-
-  Fast, typo-tolerant open-source search engine built in C++ engineered for instant search-as-you-type experiences with Raft-based high availability and low operational overhead.
-
-
-
-- **[Qdrant](https://github.com)**  
-
-  High-performance open-source vector and hybrid search engine written in Rust featuring custom payload-aware HNSW indexes, sparse vector BM25 support, and distributed cluster mode.
-
-
-
-- **[Weaviate](https://github.com)**  
-
-  Open-source vector and hybrid search database written in Go combining inverted BM25 indexes with HNSW vector graphs and modular generative/reranking pipelines.
-
-
-
-- **[Milvus](https://github.com)**  
-
+- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
   Cloud-native open-source distributed vector search engine featuring disaggregated compute/storage nodes (Query Nodes, Data Nodes, Index Nodes) for billion-scale similarity search.
 
+- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+  High-performance open-source vector and hybrid search engine written in Rust featuring custom payload-aware HNSW indexes, sparse vector BM25 support, and distributed cluster mode.
 
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+  Fast, typo-tolerant open-source search engine built in C++ engineered for instant search-as-you-type experiences with Raft-based high availability and low operational overhead.
 
-- **[Apache Solr](https://github.com)**  
+- **[ZincSearch](https://github.com/zincsearch/zincsearch)** [![GitHub stars](https://img.shields.io/github/stars/zincsearch/zincsearch?style=social&color=white)](https://github.com/zincsearch/zincsearch/stargazers)  
+  Lightweight, single-binary full-text search engine written in Go designed as a low-footprint alternative to Elasticsearch.
 
-  Battle-tested, enterprise open-source search platform built on Apache Lucene offering distributed indexing (SolrCloud), faceted navigation, geospatial search, and dense vector retrieval.
+- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
+  Open-source vector and hybrid search database written in Go combining inverted BM25 indexes with HNSW vector graphs and modular generative/reranking pipelines.
 
+- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
+  Full-text search engine library written in Rust inspired by Apache Lucene, powering high-performance search nodes and embedded indexes.
 
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  Community-driven, Apache 2.0-licensed distributed search and analytics engine forked from Elasticsearch supporting dedicated master, data, ingest, and ML compute nodes.
 
-- **[Manticore Search](https://github.com)**  
+- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
+  High-performance open-source database and search engine written in C++ with SQL/HTTP interfaces, columnar storage, and fast full-text + vector search.
 
-  Ultra-fast open-source C++ search engine and columnar database supporting real-time inverted indexes, full-text ranking, vector search, and MySQL wire-protocol compatibility.
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+  Cloud-native, distributed search engine built on Tantivy for sub-second full-text search directly over object storage (S3, GCS, Azure Blob).
 
+- **[Vespa](https://github.com/vespa-engine/vespa)** [![GitHub stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
+  High-performance open-source engine for low-latency computation over large datasets, combining lexical BM25 search, approximate nearest-neighbor vector search, and real-time ML ranking.
 
+---
 
-- **[Quickwit](https://github.com)**  
+## 📈 Star History
 
-  Cloud-native open-source search and log analytics engine written in Rust with decoupled compute and stateless search nodes querying directly over Amazon S3 and object storage.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Dedicated-Search-Compute-Nodes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Dedicated-Search-Compute-Nodes&type=date&legend=top-left)
 
+---
 
+## 💖 Support
 
-- **[ParadeDB (`pg_search`)](https://github.com)**  
+Thank you for exploring **Awesome Dedicated Search Compute Nodes**! If you find this curated list helpful:
 
-  Open-source PostgreSQL extension powered by Rust and Tantivy that turns dedicated Postgres read replicas into high-speed BM25 full-text and hybrid search nodes.
-
-
-
-- **[Tantivy](https://github.com)**  
-
-  Full-text search engine library written in Rust inspired by Apache Lucene, used to build custom, low-overhead dedicated search microservices and embedded engines.
-
-
-
-- **[Apache Lucene](https://github.com)**  
-
-  Foundational open-source Java search engine library powering inverted indexes, BM25 scoring, BKD trees, and HNSW vector graphs behind Elasticsearch, OpenSearch, and Solr.
-
-
-
-- **[ZincSearch](https://github.com)**  
-
-  Lightweight, single-binary open-source search engine written in Go with a React UI and Elasticsearch-compatible ingestion APIs for low-footprint full-text search.
-
-
-
-- **[Sonic](https://github.com)**  
-
-  Fast, lightweight, schema-less open-source search backend written in Rust designed for instant identifier/autocomplete lookups with minimal RAM usage.
-
-
-
-- **[Bleve](https://github.com)**  
-
-  Modern open-source full-text search and indexing library written in Go supporting faceted search, geospatial queries, and pluggable key-value storage engines.
-
-
-
-- **[Xapian](https://github.com)**  
-
-  Mature, open-source probabilistic information retrieval library written in C++ supporting ranked keyword search, boolean operators, and synonym expansion.
-
-
-
-- **[Sphinx Search](https://github.com)**  
-
-  Classic open-source full-text search server engineered to provide fast, relevant text search directly over SQL databases (MySQL, PostgreSQL) via SphinxQL.
-
-
-
-- **[pgvector & pg_textsearch (PostgreSQL)](https://github.com)**  
-
-  Open-source PostgreSQL extensions enabling dedicated Postgres search replicas to execute HNSW vector similarity and hybrid full-text queries alongside relational filters.
-
-
-
-- **[LanceDB](https://github.com)**  
-
-  Open-source developer-friendly vector and full-text search database built on the columnar Lance format for zero-copy disk/object-storage retrieval.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Marqo](https://github.com)** — Open-source tensor search engine built on Vespa/OpenSearch that handles end-to-end multimodal (text + image) embedding generation and retrieval.
-
-- **[Chroma](https://github.com)** — Open-source AI-native embedding and full-text search database designed for fast local and distributed RAG pipelines.
-
-- **[RediSearch (Redis Stack / Valkey Search)](https://github.com)** — High-throughput in-memory secondary indexing, full-text search, and vector similarity engine running on dedicated Redis/Valkey nodes.
-
-- **[FlexSearch](https://github.com)** — High-speed, zero-dependency open-source full-text search library for JavaScript/Node.js edge nodes and browser search indexes.
-
-- **[Whoosh](https://github.com)** — Pure-Python open-source full-text indexing and searching library for lightweight embedded search tools.
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new search engines
+- 📢 **Share** it with your team or community
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
