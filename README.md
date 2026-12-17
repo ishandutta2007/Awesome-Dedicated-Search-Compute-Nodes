@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Dedicated Search Nodes](https://mongodb.com)**  
-
-  Dedicated, isolated compute infrastructure in MongoDB Atlas running Apache Lucene separately from core operational database nodes to scale full-text and vector search independently.
-
-
-
-- **[Elastic Cloud (Managed Elasticsearch)](https://elastic.co)**  
-
-  Hosted distributed search and analytics platform providing dedicated coordinating, ingest, and data compute nodes for full-text search, observability, and hybrid vector retrieval.
-
-
-
-- **[Algolia](https://algolia.com)**  
-
-  Hosted Search-as-a-Service platform delivering sub-20ms typo-tolerant search, faceted filtering, AI re-ranking, and global edge replication offloaded from primary databases.
-
-
-
-- **[Typesense Cloud](https://typesense.org)**  
-
-  Managed cloud service for Typesense offering dedicated, globally distributed RAM-optimized search clusters with zero-ops scaling and sub-50ms instant search.
-
-
-
-- **[Meilisearch Cloud](https://meilisearch.com)**  
-
-  Fully managed cloud platform for Meilisearch providing dedicated search instances, automated updates, analytics, and hybrid semantic/keyword search APIs.
-
-
-
-- **[Amazon OpenSearch Service](https://amazon.com)**  
-
-  Managed AWS service for deploying and scaling dedicated OpenSearch clusters with UltraWarm/Cold storage tiers, k-NN vector search, and isolated master/data nodes.
-
-
-
-- **[Vespa Cloud](https://vespa.ai)**  
-
-  Managed big-data serving engine designed for real-time hybrid search, tensor evaluation, recommendation systems, and multi-stage ML ranking over billion-document datasets.
-
-
-
-- **[Pinecone](https://pinecone.io)**  
-
-  Serverless and pod-based managed vector search database offering dedicated compute/storage isolation, sparse-dense hybrid search, and low-latency metadata filtering.
-
-
-
-- **[Qdrant Cloud](https://qdrant.tech)**  
-
-  Managed cloud service for the Qdrant vector search engine offering dedicated compute nodes, distributed sharding, binary quantization, and hybrid sparse+dense retrieval.
-
-
-
-- **[Weaviate Cloud (WCD)](https://weaviate.io)**  
-
-  Managed AI-native vector and hybrid search database service providing dedicated compute clusters, multi-tenancy isolation, and built-in BM25 + vector fusion.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon OpenSearch Service](https://amazon.com)** | Managed AWS service for deploying and scaling dedicated OpenSearch clusters with UltraWarm/Cold storage tiers, k-NN vector search, and isolated master/data nodes. | Starts at ~$0.02–$0.04/hr (~$15–$30/mo) for `t2.micro.search` / `t3.small.search` (+ ~$0.11/GB-mo EBS); Serverless starts at $0.24/OCU-hr. | 12-month AWS Free Tier: 750 instance-hrs/mo (`t2.small.search` or `t3.small.search`, Single-AZ) + 10 GB/mo EBS storage. | ~$2.71T–$2.81T market cap (~$717B–$797B annual revenue) |
+| **[MongoDB Atlas Dedicated Search Nodes](https://mongodb.com)** | Dedicated, isolated compute infrastructure in MongoDB Atlas running Apache Lucene separately from core operational database nodes to scale full-text and vector search independently. | Paid add-on on M10+ clusters; requires min 2 dedicated search nodes (starting at `S20` tier, billed hourly per node). | Dedicated Search Nodes not supported on free tier. M0 Free cluster (shared) allows max 3 search/vector indexes, 3 KB index def, 512 MB storage. | ~$20B–$27B market cap (~$2.46B–$2.5B annual revenue) |
+| **[Elastic Cloud (Managed Elasticsearch)](https://elastic.co)** | Hosted distributed search and analytics platform providing dedicated coordinating, ingest, and data compute nodes for full-text search, observability, and hybrid vector retrieval. | Hosted Standard tier starts at ~$99/mo; Serverless starts at ~$24+/mo ($0.047/GB-mo retained + VCUs). | 14-day free trial (no credit card required); 7-day free trial via AWS Marketplace. | ~$8.1B–$8.8B market cap (~$1.74B annual revenue) |
+| **[Algolia](https://algolia.com)** | Hosted Search-as-a-Service platform delivering sub-20ms typo-tolerant search, faceted filtering, AI re-ranking, and global edge replication offloaded from primary databases. | Grow PAYG starts at $0/mo base, then $0.50/1,000 extra search requests & $0.40/1,000 extra records; Grow Plus $1.75/1,000 requests. | Forever-free Build plan: 10,000 search requests/mo, 50,000 records, 5,000 AI recs/mo, 1 GB index size, 10 KB max record size. | $2.25B valuation (~$250M est. ARR) |
+| **[Pinecone](https://pinecone.io)** | Serverless and pod-based managed vector search database offering dedicated compute/storage isolation, sparse-dense hybrid search, and low-latency metadata filtering. | Builder plan starts at $20/mo; Standard serverless starts at $50/mo minimum usage fee; Enterprise starts at $500/mo min. | Forever-free Starter plan: 2 GB storage, 5 serverless indexes, 100 namespaces/index, 1M RUs/mo, 2M WUs/mo (AWS `us-east-1` only). | $750M valuation ($138M total funding) |
+| **[Qdrant Cloud](https://qdrant.tech)** | Managed cloud service for the Qdrant vector search engine offering dedicated compute nodes, distributed sharding, binary quantization, and hybrid sparse+dense retrieval. | Standard usage-based clusters start at ~$60–$120/mo depending on CPU, RAM, and disk sizing. | Forever-free single-node cluster: 1 GB RAM, 4 GB disk storage, 0.5 vCPU (no HA or SLA). | ~$293M est. valuation ($87.8M total funding) |
+| **[Weaviate Cloud (WCD)](https://weaviate.io)** | Managed AI-native vector and hybrid search database service providing dedicated compute clusters, multi-tenancy isolation, and built-in BM25 + vector fusion. | Flex plan starts at $45/mo (pay-as-you-go); Premium plan starts at ~$400/mo base minimum. | Forever-free Sandbox: 1 cluster, 100,000 objects, 1 GB RAM, 10 GB disk, 1 collection (3 tenants), 2,000 embedding reqs/day. | ~$200M valuation ($67.7M total funding) |
+| **[Vespa Cloud](https://vespa.ai)** | Managed big-data serving engine designed for real-time hybrid search, tensor evaluation, recommendation systems, and multi-stage ML ranking over billion-document datasets. | Resource-based pricing (compute, memory, storage, GPU) across Startup, Basic, Commercial, and Enterprise plans. | Free trial with $300 in usage credits (no credit card required; app stops when credits run out). | ~$124M est. valuation ($31M Series A) |
+| **[Meilisearch Cloud](https://meilisearch.com)** | Fully managed cloud platform for Meilisearch providing dedicated search instances, automated updates, analytics, and hybrid semantic/keyword search APIs. | Starts at ~$14.88–$20/mo (XS instance tier + base resource/disk costs). | 14-day free trial (no credit card required); no permanent free cloud tier. | ~$60M est. valuation ($22M total funding) |
+| **[Typesense Cloud](https://typesense.org)** | Managed cloud service for Typesense offering dedicated, globally distributed RAM-optimized search clusters with zero-ops scaling and sub-50ms instant search. | Starts at ~$0.03–$0.045/hr (~$21.60–$32/mo) for 0.5 GB RAM / 2 Burst vCPUs. | One-time free allowance: 720 node-hours (~30 days) on 0.5 GB RAM / 2 vCPU cluster + 10 GB outbound bandwidth. | Bootstrapped ($0 VC funding), >$10M ARR |
 
 
 
